@@ -46,5 +46,7 @@ Title: "BRExameHPVCEPHEID"
 * ^property[=].type = #boolean
 * ^extension.url = "http://fhir.org/FHIRsmith/StructureDefinition/ocl-codesystem"
 * ^extension.valueBoolean = true
-* ^content = #not-present
+* ^content = #complete
 * ^meta.lastUpdated = "2025-09-10T12:59:42.390Z"
+* #OUT "Outros HPV ( 31, 33, 35, 39, 51, 52, 56, 58, 59, 66 e 68)"
+* #HPV1845 "Human papilloma virus 18+45 mRNA"
